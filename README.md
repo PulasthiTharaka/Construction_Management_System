@@ -5,6 +5,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Year](https://img.shields.io/badge/Built%20in-2020-2E8B57)
 ![SLIIT](https://img.shields.io/badge/SLIIT-Year%201%20Semester%202-orange)
 ![Status](https://img.shields.io/badge/status-coursework-lightgrey)
 
@@ -17,12 +18,28 @@ Visitors can browse the company's services, projects, awards, news and offers.
 Clients can register a construction project and manage their profile, and admins
 can answer and publish FAQ entries.
 
+![EverGreen Constructions home page](docs/screenshots/home.jpg)
+
 ## Features
 
 - Public pages: home, services, projects, awards, news, offers, about and contact
 - Client registration (with project details), login, profile and profile editing
 - Admin registration, login and profile
 - FAQ: visitors ask questions; admins answer, publish, hide or delete them
+
+## Screenshots
+
+| Services | Projects |
+|:---:|:---:|
+| ![Services page](docs/screenshots/services.jpg) | ![Projects page](docs/screenshots/projects.jpg) |
+| **Client registration** | **FAQ** |
+| ![Client registration form](docs/screenshots/register.jpg) | ![FAQ page](docs/screenshots/faq.jpg) |
+
+**FAQ admin:** answer, publish, hide or delete questions
+
+![FAQ admin page](docs/screenshots/faq-admin.jpg)
+
+All names and contact details shown are sample data.
 
 ## Tech stack
 
@@ -67,6 +84,16 @@ This is a first-year student project. **Do not use it in production.**
 - There are no sessions: profile, edit and admin pages do not check who is logged in.
 - Editing a profile matches records by their old values, not by client ID.
 - The layout is not responsive; zoom in or out to suit your screen.
+
+## Repository layout
+
+```
+*.html, *.php         Pages and form handlers
+css/, js/, img/       Styles, scripts and images
+Database/cms.sql      Database schema and sample data
+config.example.php    Template for your database settings
+docs/screenshots/     Images used in this README
+```
 
 ## Team
 
