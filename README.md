@@ -8,6 +8,8 @@
 ![SLIIT](https://img.shields.io/badge/SLIIT-Year%201%20Semester%202-orange)
 ![Status](https://img.shields.io/badge/status-coursework-lightgrey)
 
+> **Built in 2020** | SLIIT Year 1 Semester 2 group project | Archived university work, tidied up and fixed for PHP 8 in 2026
+
 A website for a fictional construction company, built as the group project for
 **IT1100 Internet & Web Technologies** (Year 1, Semester 2, 2020) at SLIIT.
 
